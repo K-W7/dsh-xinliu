@@ -6,7 +6,7 @@
 //   2. 六个工具：开流 / 敲定一节 / 记待定 / 记障碍 / 看进度 / 锁版
 //   3. /flow 命令：start / status / lock / reopen / drop / help
 //
-// 契约依据（DSH 0.2.x，取自本机 dsh-memory-layer@0.11.1 / dsh-fuse@2.0.6 源码）：
+// 契约依据（DSH 0.3.x：0.3.0-rc.1 实机核准，下面四条接口均未变）：
 //   export const inject = ['systemPrompt']
 //   ctx.systemPrompt.context({ name, order, text: () => string })   // 每轮重新求值，返回空串=不占 token
 //   ctx.tools.register({ name, description, parameters, output:{schema, render}, presentCall, execute })
